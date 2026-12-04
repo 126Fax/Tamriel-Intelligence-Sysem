@@ -1,0 +1,11 @@
+# Third-party notice
+
+This project uses content from the Unofficial Elder Scrolls Pages (UESP) wiki.
+
+UESP wiki text is identified as licensed under Creative Commons Attribution-ShareAlike 2.5 (CC BY-SA 2.5), subject to UESP policies and content-specific notices. UESP is not affiliated with or endorsing this project.
+
+- UESP: https://en.uesp.net/wiki/
+- UESP copyright and ownership policy: https://en.uesp.net/wiki/UESPWiki:Copyright_and_Ownership
+- CC BY-SA 2.5: https://creativecommons.org/licenses/by-sa/2.5/
+
+See [ATTRIBUTION.md](ATTRIBUTION.md) and [docs/data-sources.md](docs/data-sources.md). This notice concerns UESP-derived content only; Bethesda/ZeniMax game intellectual property and other third-party materials may have separate rights and terms.
