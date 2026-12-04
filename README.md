@@ -13,6 +13,15 @@ The implementations use separate databases and are not yet feature-equivalent.
 - **Top-down retrieval:** answers a limited set of questions from those
   structured records and source pages.
 
+## Data attribution and licensing
+
+This project uses lore material sourced from the Unofficial Elder Scrolls Pages
+(UESP) wiki. See [ATTRIBUTION.md](ATTRIBUTION.md), [NOTICE](NOTICE), and
+[Data sources and licensing notes](docs/data-sources.md) for attribution,
+source provenance, and third-party content scope. UESP-derived wiki text has
+licensing conditions; this does not mean all Elder Scrolls or Bethesda/ZeniMax
+material is covered by the same licence.
+
 ## Rust quick start
 
 From the repository root, build and run the Rust tests:
