@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Common cold",
+    "description": "A mild viral upper-respiratory illness.",
+    "symptoms": [
+      "runny nose",
+      "blocked nose",
+      "sneezing",
+      "sore throat",
+      "mild cough",
+      "cough",
+      "congestion"
+    ],
+    "self_care": [
+      "Rest and drink fluids.",
+      "Consider asking a pharmacist about suitable symptom relief."
+    ],
+    "when_to_seek_help": "Contact a GP or NHS 111 if symptoms worsen, persist, or you are concerned."
+  },
+  {
+    "name": "Seasonal allergies (hay fever)",
+    "description": "An allergic reaction often triggered by pollen.",
+    "symptoms": [
+      "sneezing",
+      "itchy eyes",
+      "watery eyes",
+      "runny nose",
+      "itchy nose"
+    ],
+    "self_care": [
+      "Limit pollen exposure where practical.",
+      "Ask a pharmacist about suitable allergy treatments."
+    ],
+    "when_to_seek_help": "Speak to a pharmacist or GP if symptoms are troublesome or not improving."
+  },
+  {
+    "name": "Tension-type headache",
+    "description": "A common type of headache that can feel like pressure or tightness.",
+    "symptoms": [
+      "mild headache",
+      "headache",
+      "pressure around head",
+      "tight band around head"
+    ],
+    "self_care": [
+      "Rest, drink water and take a break from screens.",
+      "Try to relax tense neck and shoulder muscles."
+    ],
+    "when_to_seek_help": "Contact a GP if headaches keep returning or are getting worse."
+  },
+  {
+    "name": "Mild dehydration",
+    "description": "Not having enough fluid in the body.",
+    "symptoms": [
+      "thirsty",
+      "thirst",
+      "dark urine",
+      "dry mouth",
+      "light headed",
+      "lightheaded",
+      "mild dizziness"
+    ],
+    "self_care": [
+      "Drink water regularly; take small sips if you feel sick.",
+      "Monitor whether urine becomes a paler colour."
+    ],
+    "when_to_seek_help": "Contact NHS 111 if symptoms do not improve or you cannot keep fluids down."
+  },
+  {
+    "name": "Indigestion / acid reflux",
+    "description": "Stomach acid can cause discomfort or a burning feeling.",
+    "symptoms": [
+      "heartburn",
+      "acid taste",
+      "sour taste",
+      "bloating",
+      "burping",
+      "indigestion",
+      "burning chest after eating"
+    ],
+    "self_care": [
+      "Try smaller meals and avoid lying down soon after eating.",
+      "Ask a pharmacist about suitable options if needed."
+    ],
+    "when_to_seek_help": "Contact a GP if symptoms are frequent, persistent or worsening. Chest pain must not automatically be treated as indigestion."
+  },
+  {
+    "name": "Mild gastroenteritis",
+    "description": "A short-lived stomach or bowel infection that can cause digestive symptoms.",
+    "symptoms": [
+      "diarrhoea",
+      "loose stools",
+      "mild stomach cramps",
+      "stomach cramps",
+      "nausea",
+      "vomiting",
+      "sickness"
+    ],
+    "self_care": [
+      "Take frequent small sips of water or oral rehydration solution.",
+      "Rest and eat when you feel able."
+    ],
+    "when_to_seek_help": "Contact NHS 111 if you have signs of dehydration, blood in your stool, persistent vomiting or symptoms are worsening."
+  },
+  {
+    "name": "Mild muscle strain",
+    "description": "A muscle may be overstretched after activity.",
+    "symptoms": [
+      "sore muscle",
+      "muscle ache",
+      "muscle pain",
+      "stiff muscle",
+      "strain",
+      "tender muscle"
+    ],
+    "self_care": [
+      "Avoid activities that make the pain worse and allow time to recover.",
+      "Use a wrapped cold pack for short periods if comfortable."
+    ],
+    "when_to_seek_help": "Seek advice if pain is severe, movement is very limited, or it is not improving."
+  },
+  {
+    "name": "Flu-like symptoms",
+    "description": "A group of symptoms that can occur with seasonal viral infections; this is not a confirmed diagnosis of influenza.",
+    "symptoms": [
+      "fever",
+      "high temperature",
+      "chills",
+      "body aches",
+      "muscle aches",
+      "tiredness",
+      "fatigue",
+      "cough",
+      "sore throat"
+    ],
+    "self_care": [
+      "Rest and drink plenty of fluids.",
+      "Ask a pharmacist about suitable symptom relief."
+    ],
+    "when_to_seek_help": "Contact a GP or NHS 111 if symptoms worsen, you are in a higher-risk group, or you are concerned."
+  }
+]
