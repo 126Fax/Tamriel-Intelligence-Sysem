@@ -75,6 +75,17 @@ The Python demos, cleaner and pipeline remain documented in
 removed until the Rust parser, question handling, cleaner and tests cover the
 needed behavior.
 
+To measure the checkout's disk usage and compare it with the previous run:
+
+```bash
+python3 src/analysis/codebase_scanner.py
+```
+
+The first run establishes a baseline; later runs report added, removed and
+resized files. The saved snapshot is under `data/performance/` and is ignored
+by Git. Git metadata and Python bytecode caches are excluded from the
+measurement.
+
 ## Migration status and promotion
 
 The Rust pipeline imports the compressed dump, stores source pages and
