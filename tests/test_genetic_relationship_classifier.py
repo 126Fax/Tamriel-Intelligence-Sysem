@@ -14,6 +14,8 @@ from bottom_up.genetic_relationship_classifier import (
     main,
     rule_based_predict,
 )
+from bottom_up.genetic_candidate_pipeline import classify_discovered_candidates
+from bottom_up.relationship_phrase_discovery import analyse_pages
 
 
 class GeneticRelationshipClassifierTests(unittest.TestCase):
@@ -148,6 +150,52 @@ class GeneticRelationshipClassifierTests(unittest.TestCase):
         test_sentences = {sentence for sentence, _ in TEST_EXAMPLES}
 
         self.assertFalse(training_sentences & test_sentences)
+
+    def test_ga_classifies_bottom_up_candidates_and_preserves_source_evidence(self):
+        discovery = analyse_pages(
+            [
+                {
+                    "namespace": "0",
+                    "title": "Skyrim",
+                    "text": "Skyrim is a province of the Empire.",
+                },
+                {
+                    "namespace": "0",
+                    "title": "Dragons",
+                    "text": "Dragons live in Skyrim.",
+                },
+                {
+                    "namespace": "0",
+                    "title": "College",
+                    "text": "The College is located in Winterhold.",
+                },
+            ],
+            sample_size=3,
+        )
+
+        result = classify_discovered_candidates(discovery)
+        examples_by_sentence = {
+            example["sentence"]: (candidate, example)
+            for candidate in result["candidates"]
+            for example in candidate["examples"]
+        }
+
+        for sentence, expected_label in (
+            ("Skyrim is a province of the Empire.", "province"),
+            ("Dragons live in Skyrim.", "lives in"),
+            ("The College is located in Winterhold.", "located in"),
+        ):
+            candidate, example = examples_by_sentence[sentence]
+            self.assertEqual(example["ga_prediction"], expected_label)
+            self.assertEqual(max(example["ga_scores"], key=example["ga_scores"].get),
+                             expected_label)
+            self.assertIn(candidate["phrase"], sentence.casefold())
+            self.assertIn("page", example)
+            self.assertIn("subject", example)
+            self.assertIn("object", example)
+
+        self.assertIn("known_relationships", result["candidates"][0])
+        self.assertNotIn("ga_prediction", discovery["candidates"][0]["examples"][0])
 
     def test_invalid_or_missing_input_is_reported(self):
         classifier = self.make_classifier()

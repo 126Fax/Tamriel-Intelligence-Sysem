@@ -125,6 +125,23 @@ set do not establish production accuracy. Possible next steps are collecting
 more independently labelled examples, adding carefully chosen features, and
 evaluating across several train/test splits.
 
+### Combined bottom-up and GA prototype
+
+`genetic_candidate_pipeline.py` connects the phrase miner to the classifier:
+it mines sentence examples with their candidate phrase, subject, object, and
+source page, then attaches a GA prediction and raw class scores to each
+example. Run it against the default bounded UESP sample with:
+
+```bash
+python -m bottom_up.genetic_candidate_pipeline --sample-size 5000
+```
+
+The GA still trains only on its small hand-labelled examples; the mined
+candidates are inputs to classify, not new training labels. Predictions are
+experimental and do not alter the full-dump pipeline, database, or knowledge
+base. The underlying feature set is narrow, so review predictions against
+their retained source evidence before using them.
+
 ### Manual exploratory tests
 
 The following are manually conducted exploratory tests using sentences
